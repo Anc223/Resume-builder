@@ -1,0 +1,52 @@
+.rb-bg{
+    background-color: ivory;
+    text-align: center;
+    margin-top: 15rem;
+    margin-left: 10rem;
+    overflow: hidden;
+}
+.txt p{
+    font-size: 24px;
+    padding-bottom: 1rem;
+}
+.rb-hd span{
+    color: navy;
+}
+
+.rb-hd h1{
+    font-size: 52px;
+    padding-bottom: 2rem;
+}
+
+.rb-btn-1{
+    background-color: black;
+    color: white;
+    border-radius: 18px;
+    padding: 10px 25px;
+    font-size: 22px;
+}
+.resumimg img {
+    width: 100%;         
+    max-width: 550px;    
+    height: auto;       
+    display: block;
+    margin: 0 auto;
+    border-radius: 12px; 
+}
+
+@media(max-width:1600px){
+    .rb-bg{
+    margin-top: 10rem;
+    margin-left: 6rem;
+    }
+    .txt p{
+    font-size: 20px;
+    }
+    .rb-hd h1{
+    font-size: 40px;
+    padding-bottom: 2rem;
+    }
+    .rb-btn-1{
+    font-size: 20px;
+    }
+}

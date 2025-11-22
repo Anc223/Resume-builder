@@ -1,0 +1,99 @@
+.blg1-bg {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 20px;
+  background-color: #f4f6f8;
+  min-height: 100vh;
+}
+
+.card {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+  max-width: 600px;
+  width: 100%;
+  text-align: left;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+.card-title {
+  font-size: 24px;
+  font-weight: bold;
+  color: #2c3e50;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.card-text {
+  font-size: 16px;
+  color: #333;
+  margin: 10px 0;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 8px;
+}
+
+.card-text:last-child {
+  border-bottom: none;
+}
+
+.upt-btn1,
+.upt-btn2 {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  margin: 15px 10px 0 0;
+  transition: 0.3s ease;
+}
+
+.upt-btn1 {
+  background-color: #007bff;
+}
+
+.upt-btn1:hover {
+  background-color: #0056b3;
+}
+
+.upt-btn2 {
+  background-color: #dc3545;
+}
+
+.upt-btn2:hover {
+  background-color: #a71d2a;
+}
+
+.pdf-btn{
+  position: absolute;
+  margin-left: 26rem;
+  border-radius: 10px;
+  background-color: #0056b3;
+  border: none;
+  color: white;
+  padding: 3px 12px;
+}
+
+@media (max-width: 768px) {
+  .card {
+    padding: 20px;
+    max-width: 90%;
+  }
+
+  .card-title {
+    font-size: 20px;
+  }
+
+  .card-text {
+    font-size: 14px;
+  }
+
+  .upt-btn1,
+  .upt-btn2 {
+    font-size: 13px;
+    padding: 8px 15px;
+  }
+}

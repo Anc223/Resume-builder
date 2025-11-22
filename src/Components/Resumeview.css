@@ -1,0 +1,54 @@
+.blg-bg {
+  padding: 2rem;
+  background-color: #f7f9fc;
+  min-height: 100vh;
+}
+
+.blg-bg .row {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.blg-bg .card {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  min-width: 20rem;
+  height: 20rem;
+}
+
+.blg-bg .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.blg-bg .card-body {
+  padding: 1rem;
+}
+
+.blg-bg .card-title {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.blg-bg .card-text {
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 1rem;
+}
+
+.blg-bg .btn-primary {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.blg-bg .btn-primary:hover {
+  background-color: #0056b3;
+}
